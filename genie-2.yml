@@ -51,3 +51,10 @@ light:
 # Import common configuration from GitHub
 packages:
   genie_common: github://pvizeli/esphome-genie/common.yml
+
+# ESP8266-specific: GitHub Pages sends TLS records up to 16 KB, which do not
+# fit in the default 512-byte receive buffer, so update checks and HTTP OTA
+# fail ("Stream pointer vanished!"). Raise the buffer to fit a full record.
+http_request:
+  verify_ssl: false
+  tls_buffer_size_rx: 16384
