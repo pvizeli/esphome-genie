@@ -8,7 +8,7 @@ esphome:
   friendly_name: "${friendly_name}"
   name_add_mac_suffix: false
   comment: "${comment}"
-  min_version: 2024.6.0
+  min_version: 2026.12.0
   project:
     name: "pvizeli.genie"
     version: "${project_version}"

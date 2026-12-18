@@ -15,7 +15,9 @@ jobs:
       files: |
         genie-2.yml
         genie-3.yml
-      esphome-version: latest
+      # Pinned ESPHome release used to build published firmware.
+      # Keep in sync with the pinned version in ci.yml.
+      esphome-version: 2026.12.1
       combined-name: esphome-genie
       release-summary: ${{ github.event.release.body }}
       release-url: ${{ github.event.release.html_url }}

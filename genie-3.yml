@@ -52,7 +52,7 @@ output:
 
 # ESP32-specific: Improv via Bluetooth for easy WiFi setup
 # Press the physical button to authorize WiFi provisioning
-esp32_improv:
+improv_ble:
   authorizer: genie_button
 
 # ESP32-specific: Enable Bluetooth proxy

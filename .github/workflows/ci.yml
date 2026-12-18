@@ -31,7 +31,8 @@ jobs:
           - genie-2
           - genie-3
         esphome-version:
-          - stable
+          # Pinned release used for published firmware (see publish-firmware.yml)
+          - 2026.12.1
           - beta
           - dev
     steps:
